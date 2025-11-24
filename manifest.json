@@ -1,0 +1,21 @@
+{
+  "short_name": "BLE Pro",
+  "name": "BLE Debugger Pro",
+  "icons": [
+    {
+      "src": "https://aistudiocdn.com/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://aistudiocdn.com/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#020617",
+  "orientation": "portrait"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "BLE Debugger Pro",
+  "description": "A powerful cross-platform Bluetooth Low Energy (BLE) debugging tool. Features include device scanning, service exploration, characteristic reading/writing (Hex/Text), and real-time logging with history management. Optimized for Chrome (Android/Desktop) and WebBLE (iOS).",
+  "requestFramePermissions": []
+}
